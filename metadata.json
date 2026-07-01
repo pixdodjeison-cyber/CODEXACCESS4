@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: CodeAccess",
+  "description": "Connecting Tech and Marketing - Agência premium de tecnologia, marketing digital e acessibilidade digital em conformidade com WCAG 2.2 e eMAG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
